@@ -2,10 +2,13 @@
 :root {
   --text: #ddd;
   --page: #080808;
-  --bg: #141414;
+  --bg-1: #141414;
   --bg-2: #242424;
+  --bg-3: #343434;
 
-  --link: #99f;
+  --button-1: #55b;
+  --button-2: #77d;
+  --button-3: #99f;
 }
 
 /* Font */
@@ -27,39 +30,51 @@ body {
 
 button {
   cursor: pointer;
+  font-family: inherit;
   color: var(--text);
   padding: 5px;
-  border: 2px var(--bg-2) solid;
-  border-radius: 0.5rem;
-  background-color: var(--bg-2);
+  border-width: 2px;
+  border-style: solid none;
+  border-top-color: var(--button-3);
+  border-bottom-color: var(--button-1);
+  border-radius: 0.25rem;
+  background-color: var(--button-2);
 }
-code {
+code:not(:has(pre)), code pre {
   color: white;
-  background-color: black;
+  padding: 0px 4px;
+  border-block: 2px solid;
+  border-top-color: var(--bg-3);
+  border-bottom-color: var(--bg-1);
+  border-radius: 0.25rem;
+  background-color: var(--bg-2);
 }
 
 h1, h2, h3 {
   text-align: center;
   margin: 0px;
+  margin-top: 1em;
 }
 ul, p {
   margin: 0px;
 }
 hr {
-  color: var(--bg-2);
+  color: var(--bg-3);
   border-style: solid;
 }
 a {
-  color: var(--link);
+  color: var(--button-3);
 }
 
 section {
   width: 80dvw;
   padding: 10px;
   margin: 5px auto;
-  border: 2px var(--bg-2) solid;
+  border-block: 2px solid;
+  border-top-color: var(--bg-3);
+  border-bottom-color: var(--bg-1);
   border-radius: 0.25rem;
-  background: var(--bg);
+  background: var(--bg-2);
   box-sizing: border-box;
 }
 section div {
